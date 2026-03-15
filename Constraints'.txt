@@ -1,0 +1,8 @@
+Contraints taken:
+must generate maximum possible downforce
+must have smooth exit flow
+should be performant for a race car spoiler
+Physical Contraints:
+cross section must be within area of 1m*0.5m.
+Computaional Domain notes:
+coordinates, x(-0.03,0.03),y(0.5,0),z(0.5,-2)
